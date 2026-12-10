@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>HotelStart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 1) INTRO: Logo-Animation (ca. 5 Sekunden) -->
+<div id="intro">
+  <img id="intro-logo" src="img/logo.svg" alt="Hotel Logo">
+  <div id="intro-welcome">Herzlich willkommen</div>
+</div>
+
+<!-- 2) INFO-SEITE -->
+<div id="info" class="hidden">
+  <header>
+    <img src="img/logo.svg" alt="Hotel Logo" class="head-logo">
+    <div class="head-text">
+      <h1>Willkommen im Hotel</h1>
+      <p id="clock"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card focusable" tabindex="0">
+      <h2>WLAN</h2>
+      <p>Netzwerk: <b>Hotel-Gast</b><br>Passwort: <b>Test1234</b></p>
+    </section>
+    <section class="card focusable" tabindex="0">
+      <h2>Frühstück</h2>
+      <p>Mo–Fr: 06:30–10:30 Uhr<br>Sa/So: 07:00–11:00 Uhr<br>Restaurant im Erdgeschoss</p>
+    </section>
+    <section class="card focusable" tabindex="0">
+      <h2>Check-out</h2>
+      <p>Bis 11:00 Uhr.<br>Später Check-out auf Anfrage an der Rezeption.</p>
+    </section>
+    <section class="card focusable" tabindex="0">
+      <h2>Rezeption</h2>
+      <p>24 Stunden für Sie da.<br>Telefon im Zimmer: <b>9</b></p>
+    </section>
+    <section class="card focusable" tabindex="0">
+      <h2>Anreise &amp; Umgebung</h2>
+      <p>S-Bahn, Parkplätze und Tipps<br>erhalten Sie an der Rezeption.</p>
+    </section>
+    <section class="card focusable" tabindex="0">
+      <h2>Notfall</h2>
+      <p>Notruf: <b>112</b><br>Fluchtwegplan an der Zimmertür.</p>
+    </section>
+  </main>
+
+  <footer>
+    <button id="btn-tv" class="focusable">&#9654;&nbsp; Zum TV-Programm</button>
+    <span class="hint">Pfeiltasten: navigieren &nbsp;·&nbsp; OK: auswählen &nbsp;·&nbsp; ZURÜCK: Fernsehen</span>
+  </footer>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
